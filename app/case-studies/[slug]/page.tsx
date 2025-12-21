@@ -42,8 +42,8 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Breadcrumbs 
             items={[
-              { label: 'Case Studies', href: '/case-studies' },
-              { label: study.client, href: `/case-studies/${study.slug}` }
+              { name: 'Case Studies', href: '/case-studies' },
+              { name: study.client, href: `/case-studies/${study.slug}` }
             ]}
           />
           <div className="mt-8">
@@ -161,16 +161,15 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
               <Button 
                 href="tel:479-445-3613" 
                 variant="primary" 
-                size="lg"
-                className="inline-flex items-center justify-center"
+                className="inline-flex items-center justify-center text-lg px-8 py-4"
               >
                 <Phone className="mr-2 h-5 w-5" />
                 Call (479) 445-3613
               </Button>
               <Button 
                 href="/contact" 
-                variant="outline" 
-                size="lg"
+                variant="secondary" 
+                className="text-lg px-8 py-4"
               >
                 Get Free Quote
               </Button>
