@@ -47,8 +47,8 @@ export default function HospitalityPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Breadcrumbs 
             items={[
-              { label: 'Industries', href: '/industries' },
-              { label: 'Hospitality', href: '/industries/hospitality' }
+              { name: 'Industries', href: '/industries' },
+              { name: 'Hospitality', href: '/industries/hospitality' }
             ]}
           />
           <div className="max-w-3xl mt-8">
@@ -60,11 +60,11 @@ export default function HospitalityPage() {
               Hotels, restaurants, event venues, and more—always guest-ready.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button href="tel:479-445-3613" variant="secondary" size="lg" className="inline-flex items-center justify-center">
+              <Button href="tel:479-445-3613" variant="secondary" className="inline-flex items-center justify-center">
                 <Phone className="mr-2 h-5 w-5" />
                 Call (479) 445-3613
               </Button>
-              <Button href="/contact" variant="outline" size="lg" className="bg-white/10 hover:bg-white/20 text-white border-white">
+              <Button href="/contact" variant="secondary" className="bg-white/10 hover:bg-white/20 text-white border-white">
                 Request Quote
               </Button>
             </div>
@@ -144,11 +144,11 @@ export default function HospitalityPage() {
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Professional Hospitality Cleaning for NWA Businesses</h2>
           <p className="text-xl mb-8 text-primary-100">Health-code compliant, guest-focused cleaning throughout Northwest Arkansas.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button href="tel:479-445-3613" variant="secondary" size="lg" className="inline-flex items-center justify-center">
+            <Button href="tel:479-445-3613" variant="secondary" className="inline-flex items-center justify-center">
               <Phone className="mr-2 h-5 w-5" />
               Call (479) 445-3613
             </Button>
-            <Button href="/contact" variant="outline" size="lg" className="bg-white/10 hover:bg-white/20 text-white border-white">
+            <Button href="/contact" variant="secondary" className="bg-white/10 hover:bg-white/20 text-white border-white">
               Get Free Quote
             </Button>
           </div>

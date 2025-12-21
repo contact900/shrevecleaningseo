@@ -100,7 +100,7 @@ export default function ResourcesPage() {
             <Button 
               href="/contact" 
               variant="secondary" 
-              size="lg"
+             
               className="inline-flex items-center justify-center"
             >
               Get Professional Cleaning Help
@@ -190,7 +190,7 @@ export default function ResourcesPage() {
             <Button 
               href="tel:479-445-3613" 
               variant="secondary" 
-              size="lg"
+             
               className="inline-flex items-center justify-center"
             >
               <Phone className="mr-2 h-5 w-5" />
@@ -198,8 +198,8 @@ export default function ResourcesPage() {
             </Button>
             <Button 
               href="/contact" 
-              variant="outline" 
-              size="lg"
+              variant="secondary" 
+             
               className="bg-white/10 hover:bg-white/20 text-white border-white"
             >
               Request Free Quote

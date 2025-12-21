@@ -116,8 +116,8 @@ export default function SchoolCleaningPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <Breadcrumbs 
               items={[
-                { label: 'Services', href: '/services' },
-                { label: 'School Cleaning', href: '/services/school-cleaning' }
+                { name: 'Services', href: '/services' },
+                { name: 'School Cleaning', href: '/services/school-cleaning' }
               ]}
             />
             <div className="max-w-3xl mt-8">
@@ -132,7 +132,7 @@ export default function SchoolCleaningPage() {
                 <Button 
                   href="tel:479-445-3613" 
                   variant="secondary" 
-                  size="lg"
+                 
                   className="inline-flex items-center justify-center"
                 >
                   <Phone className="mr-2 h-5 w-5" />
@@ -140,8 +140,8 @@ export default function SchoolCleaningPage() {
                 </Button>
                 <Button 
                   href="/contact" 
-                  variant="outline" 
-                  size="lg"
+                  variant="secondary" 
+                 
                   className="bg-white/10 hover:bg-white/20 text-white border-white"
                 >
                   Request Quote
@@ -314,7 +314,7 @@ export default function SchoolCleaningPage() {
               <Button 
                 href="tel:479-445-3613" 
                 variant="secondary" 
-                size="lg"
+               
                 className="inline-flex items-center justify-center"
               >
                 <Phone className="mr-2 h-5 w-5" />
@@ -322,8 +322,8 @@ export default function SchoolCleaningPage() {
               </Button>
               <Button 
                 href="/contact" 
-                variant="outline" 
-                size="lg"
+                variant="secondary" 
+               
                 className="bg-white/10 hover:bg-white/20 text-white border-white"
               >
                 Get Free Quote
