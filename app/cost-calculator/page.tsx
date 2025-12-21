@@ -89,17 +89,15 @@ export default function CostCalculatorPage() {
             <Button 
               href="tel:479-445-3613" 
               variant="secondary" 
-              size="lg"
-              className="inline-flex items-center justify-center"
+              className="inline-flex items-center justify-center text-lg px-8 py-4"
             >
               <Phone className="mr-2 h-5 w-5" />
               Call (479) 445-3613
             </Button>
             <Button 
               href="/contact" 
-              variant="outline" 
-              size="lg"
-              className="bg-white/10 hover:bg-white/20 text-white border-white"
+              variant="secondary" 
+              className="bg-white/10 hover:bg-white/20 text-white border-white text-lg px-8 py-4"
             >
               Request Free Assessment
             </Button>
