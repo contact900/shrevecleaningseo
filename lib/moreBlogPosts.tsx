@@ -1133,7 +1133,7 @@ export const moreBlogPosts: BlogPost[] = [
         </ol>
 
         <h3>About Your Budget</h3>
-        <ol start="9">
+        <ol start={9}>
           <li>What do we currently spend on supplies and equipment?</li>
           <li>What is staff coordination time worth?</li>
           <li>Are we delaying facility maintenance due to inadequate cleaning?</li>
@@ -1142,7 +1142,7 @@ export const moreBlogPosts: BlogPost[] = [
         </ol>
 
         <h3>About Your Priorities</h3>
-        <ol start="14">
+        <ol start={14}>
           <li>How important is facility appearance to first impressions?</li>
           <li>Do we want volunteers focused on ministry rather than maintenance?</li>
           <li>Is cleaning creating conflict or resentment?</li>
