@@ -24,7 +24,7 @@ const faqs: FAQItem[] = [
     answer: 'Absolutely. We provide specialized retail cleaning services for stores, shopping centers, and retail facilities throughout Bentonville, ensuring your space is always customer-ready.',
   },
   {
-    question: 'What's the typical cost for office cleaning in Bentonville?',
+    question: "What's the typical cost for office cleaning in Bentonville?",
     answer: 'Cleaning costs depend on your office size, cleaning frequency, and specific requirements. Bentonville office cleaning typically ranges from daily service for large corporate offices to weekly maintenance for smaller spaces. Contact us for a customized quote.',
   },
   {

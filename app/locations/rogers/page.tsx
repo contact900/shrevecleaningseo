@@ -28,7 +28,7 @@ const faqs: FAQItem[] = [
     answer: 'Yes, we provide commercial cleaning services throughout all areas of Rogers including Pinnacle Hills, historic downtown Rogers, industrial parks, and all business districts.',
   },
   {
-    question: 'What's your availability for Rogers businesses?',
+    question: "What's your availability for Rogers businesses?",
     answer: 'We offer 24/7 cleaning services in Rogers to accommodate any schedule, including night shifts for warehouses, weekend service, and flexible timing for all types of businesses.',
   },
 ];
